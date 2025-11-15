@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: hsl(0, 37%, 93%);
+  color: #333;
+}
+
+header {
+  background-color:purple;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  text-align: center;
+  padding: 20px;
+  background-color: plum;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+footer {
+  background-color:purple;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.intro img {
+  border-radius: 18px;
+  margin-top: 28px;
+}
+
+.trend-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.trend-card {
+  background-color: #ffe0f0;
+  border: 1px solid #f4b4d6;
+  border-radius: 8px;
+  width: 220px;
+  padding: 15px;
+  transition: transform 0.2s;
+}
+
+.trend-card:hover {
+  transform: scale(1.05);
+}
+
+.trend-card img {
+  border-radius: 8px;
+}
+
+button {
+  background-color: #d63384;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8b005d;
+}
+
+ 
